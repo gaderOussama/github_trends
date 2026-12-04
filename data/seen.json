@@ -320,5 +320,10 @@
   "ankurmans/caldrin-search-oss",
   "huggingface/funes",
   "QuoteMem/QuoteMem",
-  "ThinkWatchProject/ThinkWatch-Lite"
+  "ThinkWatchProject/ThinkWatch-Lite",
+  "mjmirza/app-store-compliance",
+  "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "Ryze-AI-Adgent/marketing-engineering-skills",
+  "everyinfra/everyinfra-agent-plugins",
+  "GoogleCloudPlatform/knowledge-compiler"
 ]
