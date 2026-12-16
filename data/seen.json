@@ -399,5 +399,7 @@
   "shell-media478/steinberg-groove-agent-6",
   "Billyhub86/datadog-agent",
   "awslabs/agent-tokenomics-framework",
-  "open-free-llm-api/openlapwing"
+  "open-free-llm-api/openlapwing",
+  "Zaneris/passenger",
+  "StanislavV01/pdfctx"
 ]
