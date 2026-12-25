@@ -458,5 +458,6 @@
   "rahilp/second-brain-cloudflare",
   "0xkernveil/BloodDB",
   "cscsearching/ai-api-price-calculator",
-  "wnzai/magpie-rust"
+  "wnzai/magpie-rust",
+  "corpdock-ai/corpdock"
 ]
